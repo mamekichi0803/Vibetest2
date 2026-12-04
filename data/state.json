@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|03 Dec (Thu)|2026-12-03T10:30:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-03T10:30:00",
-    "title": "03 Dec (Thu)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Onegin (John Cranko)|2026-12-04T19:30:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-04T19:30:00",
