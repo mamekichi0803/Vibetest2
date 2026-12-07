@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|06 Dec (Sun)|2026-12-06T11:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-06T11:00:00",
-    "title": "06 Dec (Sun)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Onegin (John Cranko)|2026-12-07T20:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-07T20:00:00",
@@ -2755,9 +2746,9 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-06",
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-07",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-06",
+    "start_date": "2026-12-07",
     "title": "Behind the Scenes Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
@@ -2817,15 +2808,6 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-27",
-    "key": "Opera national de Paris|Turandot|2026-11-27",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-27",
-    "title": "Turandot",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Opéra Bastille"
-  },
-  {
     "end_date": "2026-12-25",
     "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
     "opera_house": "Opera national de Paris",
@@ -2833,6 +2815,15 @@
     "title": "La Clemenza di Tito",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Palais Garnier"
+  },
+  {
+    "end_date": "2026-12-27",
+    "key": "Opera national de Paris|Turandot|2026-11-27",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-27",
+    "title": "Turandot",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Opéra Bastille"
   },
   {
     "end_date": "2026-12-20",
