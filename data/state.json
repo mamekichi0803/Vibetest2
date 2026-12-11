@@ -2709,19 +2709,10 @@
     "venue": "Main Stage"
   },
   {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Carmen|2026-12-10",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-10",
-    "title": "Carmen",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
     "end_date": "2026-12-18",
-    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-10",
+    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-12",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-10",
+    "start_date": "2026-12-12",
     "title": "Un ballo in maschera (A Masked Ball)",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
@@ -2737,37 +2728,19 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-10",
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-11",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-10",
+    "start_date": "2026-12-11",
     "title": "Behind the Scenes Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
-    "end_date": "2026-12-20",
-    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-10",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-10",
-    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
     "end_date": null,
-    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-10",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-10",
-    "title": "The Making of The Nutcracker tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Friends Rehearsals|2026-12-11",
+    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-11",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-11",
-    "title": "Friends Rehearsals",
+    "title": "The Making of The Nutcracker tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
@@ -2790,13 +2763,31 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-25",
-    "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-24",
-    "title": "La Clemenza di Tito",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Palais Garnier"
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Tea and Tour|2026-12-12",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-12",
+    "title": "Tea and Tour",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Tinsel and Tales: Stories around the Tree|2026-12-12",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-12",
+    "title": "Tinsel and Tales: Stories around the Tree",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Make and Believe: Crafts and Dressing up|2026-12-12",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-12",
+    "title": "Make and Believe: Crafts and Dressing up",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
   },
   {
     "end_date": "2026-12-27",
@@ -2806,6 +2797,15 @@
     "title": "Turandot",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Opéra Bastille"
+  },
+  {
+    "end_date": "2026-12-25",
+    "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-24",
+    "title": "La Clemenza di Tito",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Palais Garnier"
   },
   {
     "end_date": "2026-12-20",
