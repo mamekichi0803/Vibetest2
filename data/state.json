@@ -1954,24 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|12 Dec (Sat)|2026-12-12T11:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-12T11:00:00",
-    "title": "12 Dec (Sat)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Wiener Staatsoper|Concert Gustav-Mahler-Saal (Chamber Music)|2026-12-12T19:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-12T19:00:00",
-    "title": "Concert Gustav-Mahler-Saal (Chamber Music)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|13 Dec (Sun)|2026-12-13T11:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-13T11:00:00",
@@ -2953,9 +2935,9 @@
   },
   {
     "end_date": "2026-12-18",
-    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-12",
+    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-15",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
+    "start_date": "2026-12-15",
     "title": "Un ballo in maschera (A Masked Ball)",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
@@ -2971,55 +2953,37 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Make and Believe: Crafts and Dressing up|2026-12-12",
+    "key": "Royal Ballet and Opera|Children's The Nutcracker Adventure Tour|2026-12-13",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
-    "title": "Make and Believe: Crafts and Dressing up",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": "2026-12-20",
-    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-12",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
-    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
+    "start_date": "2026-12-13",
+    "title": "Children's The Nutcracker Adventure Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-12",
+    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-13",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
-    "title": "Behind the Scenes Tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-12",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
+    "start_date": "2026-12-13",
     "title": "The Making of The Nutcracker tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
-    "end_date": "2026-12-19",
-    "key": "Royal Ballet and Opera|Stay Tuned|2026-12-12",
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-13",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-12",
-    "title": "Stay Tuned",
+    "start_date": "2026-12-13",
+    "title": "Behind the Scenes Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Children's The Nutcracker Adventure Tour|2026-12-13",
+    "end_date": "2026-12-19",
+    "key": "Royal Ballet and Opera|Stay Tuned|2026-12-13",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-13",
-    "title": "Children's The Nutcracker Adventure Tour",
+    "title": "Stay Tuned",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
@@ -3033,13 +2997,22 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-27",
-    "key": "Opera national de Paris|Turandot|2026-11-27",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-27",
-    "title": "Turandot",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Opéra Bastille"
+    "end_date": "2026-12-20",
+    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-15",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-15",
+    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Live Music in the Paul Hamlyn Hall|2026-12-15",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-15",
+    "title": "Live Music in the Paul Hamlyn Hall",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
   },
   {
     "end_date": "2026-12-25",
@@ -3049,6 +3022,15 @@
     "title": "La Clemenza di Tito",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Palais Garnier"
+  },
+  {
+    "end_date": "2026-12-27",
+    "key": "Opera national de Paris|Turandot|2026-11-27",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-27",
+    "title": "Turandot",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Opéra Bastille"
   },
   {
     "end_date": "2026-12-20",
