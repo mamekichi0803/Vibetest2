@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|Die Zauber­Flöte (Wolfgang Amadeus Mozart)|2026-12-15T18:30:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-15T18:30:00",
-    "title": "Die Zauber­Flöte (Wolfgang Amadeus Mozart)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Onegin (John Cranko)|2026-12-16T20:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-16T20:00:00",
@@ -2916,10 +2907,10 @@
     "venue": "Main Stage"
   },
   {
-    "end_date": "2026-12-18",
-    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-15",
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Un ballo in maschera (A Masked Ball)|2026-12-18",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-15",
+    "start_date": "2026-12-18",
     "title": "Un ballo in maschera (A Masked Ball)",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
@@ -2944,10 +2935,10 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-16",
+    "key": "Royal Ballet and Opera|The Nutcracker|2026-12-16",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-16",
-    "title": "Behind the Scenes Tour",
+    "title": "The Nutcracker",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
@@ -2961,20 +2952,20 @@
     "venue": null
   },
   {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|The Nutcracker|2026-12-16",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-16",
-    "title": "The Nutcracker",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
     "end_date": "2026-12-19",
     "key": "Royal Ballet and Opera|Stay Tuned|2026-12-16",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-16",
     "title": "Stay Tuned",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-17",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-17",
+    "title": "Behind the Scenes Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
@@ -2997,15 +2988,6 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-27",
-    "key": "Opera national de Paris|Turandot|2026-11-27",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-27",
-    "title": "Turandot",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Opéra Bastille"
-  },
-  {
     "end_date": "2026-12-25",
     "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
     "opera_house": "Opera national de Paris",
@@ -3013,6 +2995,15 @@
     "title": "La Clemenza di Tito",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Palais Garnier"
+  },
+  {
+    "end_date": "2026-12-27",
+    "key": "Opera national de Paris|Turandot|2026-11-27",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-27",
+    "title": "Turandot",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Opéra Bastille"
   },
   {
     "end_date": "2026-12-20",
