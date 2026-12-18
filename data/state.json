@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|La Damnation De Faust (Hector Berlioz)|2026-12-17T19:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-17T19:00:00",
-    "title": "La Damnation De Faust (Hector Berlioz)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Die Zauber­Flöte (Wolfgang Amadeus Mozart)|2026-12-18T19:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-18T19:00:00",
@@ -2908,9 +2899,9 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|The Magic Flute|2026-12-17",
+    "key": "Royal Ballet and Opera|The Magic Flute|2026-12-30",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
+    "start_date": "2026-12-30",
     "title": "The Magic Flute",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
@@ -2926,51 +2917,6 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-17",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
-    "title": "Behind the Scenes Tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": "2026-12-20",
-    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-17",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
-    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-17",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
-    "title": "The Making of The Nutcracker tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Architecture Tour|2026-12-17",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
-    "title": "Architecture Tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": "2026-12-19",
-    "key": "Royal Ballet and Opera|Stay Tuned|2026-12-17",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-17",
-    "title": "Stay Tuned",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
     "key": "Royal Ballet and Opera|Tea and Tour|2026-12-18",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-18",
@@ -2979,13 +2925,49 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-25",
-    "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-24",
-    "title": "La Clemenza di Tito",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Palais Garnier"
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Children's The Nutcracker Adventure Tour|2026-12-18",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-18",
+    "title": "Children's The Nutcracker Adventure Tour",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-18",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-18",
+    "title": "Behind the Scenes Tour",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": "2026-12-20",
+    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-18",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-18",
+    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-18",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-18",
+    "title": "The Making of The Nutcracker tour",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": "2026-12-19",
+    "key": "Royal Ballet and Opera|Stay Tuned|2026-12-18",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-18",
+    "title": "Stay Tuned",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
   },
   {
     "end_date": "2026-12-27",
@@ -3002,6 +2984,15 @@
     "opera_house": "Opera national de Paris",
     "start_date": "2026-12-05",
     "title": "Paris Opera Ballet School Demonstrations",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Palais Garnier"
+  },
+  {
+    "end_date": "2026-12-25",
+    "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-24",
+    "title": "La Clemenza di Tito",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Palais Garnier"
   },
