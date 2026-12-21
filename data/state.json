@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|20 Dec (Sun)|2026-12-20T11:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-20T11:00:00",
-    "title": "20 Dec (Sun)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Swan Lake (Rudolf Nurejew)|2026-12-21T19:30:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-21T19:30:00",
@@ -2881,15 +2872,6 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes|2026-12-20",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-20",
-    "title": "'You're Worth It' Afternoon tea and tour: Beauty, Ballet and Behind the Scenes",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
     "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-21",
     "opera_house": "Royal Ballet and Opera",
     "start_date": "2026-12-21",
@@ -2943,13 +2925,13 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-20",
-    "key": "Opera national de Paris|Paris Opera Ballet School Demonstrations|2026-12-05",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-12-05",
-    "title": "Paris Opera Ballet School Demonstrations",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Palais Garnier"
+    "end_date": "2027-02-26",
+    "key": "Royal Ballet and Opera|Stages and Cells of Covent Garden|2027-01-03",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2027-01-03",
+    "title": "Stages and Cells of Covent Garden",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
   },
   {
     "end_date": "2026-12-27",
