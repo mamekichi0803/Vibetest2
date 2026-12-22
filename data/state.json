@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|Swan Lake (Rudolf Nurejew)|2026-12-21T19:30:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-21T19:30:00",
-    "title": "Swan Lake (Rudolf Nurejew)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|22 Dec (Tue)|2026-12-22T10:30:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-22T10:30:00",
@@ -2872,55 +2863,37 @@
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-21",
+    "key": "Royal Ballet and Opera|Children's The Nutcracker Adventure Tour|2026-12-22",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
-    "title": "Behind the Scenes Tour",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Tea Dance|2026-12-21",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
-    "title": "Tea Dance",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Recitals at Lunch|2026-12-21",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
-    "title": "Recitals at Lunch",
-    "url": "https://www.rbo.org.uk/tickets-and-events",
-    "venue": null
-  },
-  {
-    "end_date": null,
-    "key": "Royal Ballet and Opera|Children's The Nutcracker Adventure Tour|2026-12-21",
-    "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
+    "start_date": "2026-12-22",
     "title": "Children's The Nutcracker Adventure Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-21",
+    "key": "Royal Ballet and Opera|The Making of The Nutcracker tour|2026-12-22",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
+    "start_date": "2026-12-22",
     "title": "The Making of The Nutcracker tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
   {
     "end_date": null,
-    "key": "Royal Ballet and Opera|The Nutcracker|2026-12-21",
+    "key": "Royal Ballet and Opera|The Nutcracker|2026-12-22",
     "opera_house": "Royal Ballet and Opera",
-    "start_date": "2026-12-21",
+    "start_date": "2026-12-22",
     "title": "The Nutcracker",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": null,
+    "key": "Royal Ballet and Opera|Behind the Scenes Tour|2026-12-30",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2026-12-30",
+    "title": "Behind the Scenes Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
   },
@@ -2934,13 +2907,22 @@
     "venue": null
   },
   {
-    "end_date": "2026-12-27",
-    "key": "Opera national de Paris|Turandot|2026-11-27",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-27",
-    "title": "Turandot",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Opéra Bastille"
+    "end_date": "2027-03-12",
+    "key": "Royal Ballet and Opera|Exhibition Tours|2027-01-08",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2027-01-08",
+    "title": "Exhibition Tours",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
+  },
+  {
+    "end_date": "2027-02-27",
+    "key": "Royal Ballet and Opera|Tea and Tour|2027-01-10",
+    "opera_house": "Royal Ballet and Opera",
+    "start_date": "2027-01-10",
+    "title": "Tea and Tour",
+    "url": "https://www.rbo.org.uk/tickets-and-events",
+    "venue": null
   },
   {
     "end_date": "2026-12-25",
@@ -2950,6 +2932,15 @@
     "title": "La Clemenza di Tito",
     "url": "https://www.operadeparis.fr/en/programme-and-tickets",
     "venue": "Palais Garnier"
+  },
+  {
+    "end_date": "2026-12-27",
+    "key": "Opera national de Paris|Turandot|2026-11-27",
+    "opera_house": "Opera national de Paris",
+    "start_date": "2026-11-27",
+    "title": "Turandot",
+    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
+    "venue": "Opéra Bastille"
   },
   {
     "end_date": "2027-01-28",
