@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|Les Pêcheurs De Perles (Georges Bizet)|2026-12-25T16:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-25T16:00:00",
-    "title": "Les Pêcheurs De Perles (Georges Bizet)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|26 Dec (Sat)|2026-12-26T11:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-26T11:00:00",
@@ -2905,15 +2896,6 @@
     "title": "Tea and Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
-  },
-  {
-    "end_date": "2026-12-25",
-    "key": "Opera national de Paris|La Clemenza di Tito|2026-11-24",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-24",
-    "title": "La Clemenza di Tito",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Palais Garnier"
   },
   {
     "end_date": "2026-12-27",
