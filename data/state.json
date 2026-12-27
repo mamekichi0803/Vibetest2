@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|26 Dec (Sat)|2026-12-26T11:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-26T11:00:00",
-    "title": "26 Dec (Sat)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|La Damnation De Faust (Hector Berlioz)|2026-12-27T19:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-27T19:00:00",
