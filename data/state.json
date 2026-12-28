@@ -1954,15 +1954,6 @@
   },
   {
     "end_date": null,
-    "key": "Wiener Staatsoper|La Damnation De Faust (Hector Berlioz)|2026-12-27T19:00:00",
-    "opera_house": "Wiener Staatsoper",
-    "start_date": "2026-12-27T19:00:00",
-    "title": "La Damnation De Faust (Hector Berlioz)",
-    "url": "https://www.wiener-staatsoper.at/en/calendar/2026/december/",
-    "venue": "Main Stage"
-  },
-  {
-    "end_date": null,
     "key": "Wiener Staatsoper|Swan Lake (Rudolf Nurejew)|2026-12-28T19:00:00",
     "opera_house": "Wiener Staatsoper",
     "start_date": "2026-12-28T19:00:00",
@@ -2887,15 +2878,6 @@
     "title": "Tea and Tour",
     "url": "https://www.rbo.org.uk/tickets-and-events",
     "venue": null
-  },
-  {
-    "end_date": "2026-12-27",
-    "key": "Opera national de Paris|Turandot|2026-11-27",
-    "opera_house": "Opera national de Paris",
-    "start_date": "2026-11-27",
-    "title": "Turandot",
-    "url": "https://www.operadeparis.fr/en/programme-and-tickets",
-    "venue": "Opéra Bastille"
   },
   {
     "end_date": "2027-01-28",
